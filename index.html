@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>🌿 Habit Garden</h1>
+      <p>Do the habit every day and watch it bloom.</p>
+    </header>
+
+    <form id="form">
+      <label for="name" class="sr-only">New habit</label>
+      <input id="name" maxlength="40" placeholder="e.g. Study 1 hour" autocomplete="off" required>
+      <button type="submit">Plant habit</button>
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <section class="stats" aria-label="Your progress">
+      <div><strong id="today">0/0</strong>done today</div>
+      <div><strong id="best">0</strong>best streak</div>
+      <div><strong id="total">0</strong>total check-ins</div>
+    </section>
+
+    <ul id="list"></ul>
+    <p id="empty">Your garden is empty. Plant your first habit above.</p>
+
+    <footer>
+      <button type="button" id="export">Export backup</button>
+      <button type="button" id="import">Import backup</button>
+      <input type="file" id="file" accept=".json" hidden>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
